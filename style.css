@@ -1,0 +1,33 @@
+.house h1 {
+
+    color: blue;
+}
+ 
+
+.bedroom{
+    background-color: lightblue;
+}
+
+#kitchen {
+    color: orange;
+}
+
+.house > div {
+    background-color: lightgrey;
+}
+
+
+.livingroom + h1 {
+    background-color: green;
+}
+
+
+.kitchen ~ bathroom {
+
+background-color: lightpink;
+
+}
+
+
+
+
